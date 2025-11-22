@@ -1,0 +1,5 @@
+{
+  "name": "MotoVibes Monitor",
+  "description": "A web application to monitor and analyze vehicle vibration data in real-time. It allows users to visualize 3-axis accelerometer data, record measurement sessions, calculate key metrics like RMS and VDV, and export data for further analysis.",
+  "requestFramePermissions": []
+}
